@@ -2,10 +2,12 @@
 
 int main(void)
 {
-    int input;
-    scanf("%d", &input);
-    if (input >= 10 && input < 15 && input ! =12)
+    int n;
+    if(scanf("%d", &n) != 1)
     {
+        if(n>10, && n<15 && n!=12)
+        {
+    
         printf("OK");
     }
     else
@@ -13,4 +15,5 @@ int main(void)
         printf("NG");
     }
     return 0;
+}
 }
