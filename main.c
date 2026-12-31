@@ -3,17 +3,16 @@
 int main(void)
 {
     int n;
-    if(scanf("%d", &n) != 1)
+    if(scanf("%d", &n) == 1)
     {
-        if(n>10, && n<15 && n!=12)
+        if(n > 10 && n < 15 && n != 12)
         {
-    
-        printf("OK");
-    }
-    else
-    {
-        printf("NG");
-    }
-    return 0;
+            printf("OK");
+        }
+        else
+        {
+            printf("NG");
+        }
+   
 }
 }
